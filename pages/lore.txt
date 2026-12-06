@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Die Geschichte von DOORS | Loors</title>
+  <meta name="description" content="Entdecke die geheimnisvolle Geschichte von Roblox DOORS, den Lichtern und den Entities.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="subpage">
+    <a href="../index.html" class="back-link">← Zurück zu Loors</a>
+
+    <header class="page-header">
+      <h1>Die Geschichte von DOORS</h1>
+      <p>
+        Die Geschichte ist geheimnisvoll und wird im Spiel nicht vollständig
+        erklärt. Der Spieler befindet sich in einer unbekannten Welt voller
+        gefährlicher Kreaturen.
+      </p>
+    </header>
+
+    <hr>
+
+    <section>
+      <h2>Der Anfang und die Reise durch das Hotel</h2>
+      <img
+        src="../assest/pic%201.jpg"
+        alt="Szene aus Roblox DOORS"
+        loading="lazy"
+        width="600"
+      >
+      <p>
+        Der Spieler kommt in einem geheimnisvollen Hotel an. Er muss durch
+        verschiedene Türen gehen, um einen Ausweg zu finden. Doch hinter jeder
+        Tür können Gefahren warten.
+      </p>
+      <p>
+        Auf der Reise begegnet der Spieler verschiedenen Entities.
+        Besonders Seek und Figure stellen große Herausforderungen dar.
+        Der Spieler muss Rätsel lösen, Gegenstände finden und überleben.
+      </p>
+    </section>
+
+    <section>
+      <h2>Guiding Light und Curious Light</h2>
+      <img
+        src="../assest/pic%202.png"
+        alt="Licht in der Welt von Roblox DOORS"
+        loading="lazy"
+        width="600"
+      >
+      <p>
+        Guiding Light ist ein blaues Licht, das dem Spieler hilft. Es gibt
+        Hinweise und unterstützt ihn bei bestimmten Herausforderungen.
+      </p>
+      <p>
+        Neben Guiding Light gibt es Curious Light. Dieses Licht ist mit den
+        anderen geheimnisvollen Kräften der DOORS-Welt verbunden und
+        unterstützt den Spieler in bestimmten Bereichen.
+      </p>
+    </section>
+
+    <section>
+      <h2>Die Minen und das Geheimnis der Entities</h2>
+      <img
+        src="../assest/pic%203.png"
+        alt="Seek aus Roblox DOORS"
+        loading="lazy"
+        width="600"
+      >
+      <p>
+        Nachdem der Spieler das Hotel erfolgreich durchquert hat, gelangt er in
+        The Mines. Dort entdeckt er eine neue Umgebung mit weiteren Gefahren
+        und Kreaturen.
+      </p>
+      <p>
+        Es ist nicht vollständig bekannt, woher alle Entities kommen oder
+        warum sie den Spieler angreifen. Die Geschichte wird durch Hinweise,
+        Dialoge, Räume und versteckte Details erzählt.
+      </p>
+      <p>
+        Die genaue Bedeutung der verschiedenen Lichter und die Herkunft der
+        Kreaturen sind teilweise noch Gegenstand von Theorien der Community.
+      </p>
+    </section>
+
+    <hr>
+
+  </main>
+</body>
+</html>

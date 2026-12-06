@@ -112,6 +112,21 @@ main {
   padding: 65px 5% 80px;
 }
 
+.home-main {
+  max-width: none;
+  padding: 0 0 80px;
+}
+
+.home-main .hero {
+  min-height: calc(100vh - 80px);
+}
+
+.home-main .world-section {
+  max-width: 1180px;
+  margin: 30px auto 0;
+  padding: 90px 5% 20px;
+}
+
 .hero {
   --mouse-x: 50%;
   --mouse-y: 50%;
@@ -125,6 +140,14 @@ main {
   min-height: 520px;
   padding: 48px 70px;
   position: relative;
+}
+
+.hero::before {
+  content: "";
+  background: rgba(20, 15, 11, .38);
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
 }
 
 .hero::after {
@@ -145,6 +168,12 @@ main {
   text-align: center;
   position: relative;
   z-index: 1;
+}
+
+.hero-copy h1,
+.hero-copy p {
+  color: #f5efe5;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, .55);
 }
 
 .hero-copy-ready {
@@ -259,6 +288,20 @@ main p {
   .subpage {
     animation: none;
   }
+
+  .subpage > .page-header,
+  .subpage > section,
+  .subpage > h2,
+  .subpage > p,
+  .subpage > ul,
+  .subpage > ol,
+  .subpage .entity {
+    animation: none;
+  }
+
+  .subpage img {
+    transition: none;
+  }
 }
 
 .subpage {
@@ -282,6 +325,53 @@ main p {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+.subpage > .page-header {
+  animation: subpageEnter .55s .06s ease both;
+}
+
+.subpage > section {
+  animation: subpageEnter .55s ease both;
+}
+
+.subpage > section:nth-of-type(2) {
+  animation-delay: .08s;
+}
+
+.subpage > section:nth-of-type(3) {
+  animation-delay: .16s;
+}
+
+.subpage > section:nth-of-type(4) {
+  animation-delay: .24s;
+}
+
+.subpage > section:nth-of-type(5) {
+  animation-delay: .32s;
+}
+
+.subpage > section:nth-of-type(6) {
+  animation-delay: .4s;
+}
+
+.subpage > h2,
+.subpage > p,
+.subpage > ul,
+.subpage > ol {
+  animation: subpageEnter .55s .14s ease both;
+}
+
+.subpage .entity {
+  animation: subpageEnter .55s ease both;
+}
+
+.subpage .entity:nth-of-type(2) {
+  animation-delay: .1s;
+}
+
+.subpage .entity:nth-of-type(3) {
+  animation-delay: .2s;
 }
 
 .subpage a {
@@ -398,6 +488,67 @@ main p {
   max-height: 520px;
   object-fit: cover;
   width: 100%;
+  transition: transform .3s ease;
+}
+
+@media (hover: hover) {
+  .subpage img:hover {
+    transform: scale(1.02);
+  }
+}
+
+.subpage .entities-section {
+  display: block;
+}
+
+.subpage .entity {
+  align-items: start;
+  column-gap: 48px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(260px, .9fr);
+  margin: 0;
+  padding: 0 0 42px;
+}
+
+.subpage .entity > header {
+  border: 0;
+  border-bottom: 1px solid #d0c3a6;
+  grid-column: 1 / -1;
+  margin-bottom: 18px;
+  padding: 0 0 16px;
+}
+
+.subpage .entity > header h2 {
+  margin: 0;
+}
+
+.subpage .entity > header p {
+  margin: 0;
+}
+
+.subpage .entity figure {
+  grid-column: 1;
+  margin: 0;
+}
+
+.subpage .entity img {
+  grid-column: auto;
+  grid-row: auto;
+  margin: 0;
+  max-height: 380px;
+  object-fit: contain;
+}
+
+.subpage .entity figcaption {
+  color: #8c806f;
+  font-family: "Segoe UI", sans-serif;
+  font-size: .9rem;
+  margin-top: 10px;
+}
+
+.subpage .entity > p {
+  grid-column: 2;
+  margin: 0 0 18px;
 }
 
 .subpage section p {
@@ -659,6 +810,22 @@ footer {
     grid-row: auto;
   }
 
+  .subpage .entity {
+    column-gap: 0;
+    grid-template-columns: 1fr;
+    row-gap: 18px;
+  }
+
+  .subpage .entity > header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .subpage .entity > p {
+    grid-column: 1;
+  }
+
   .subpage .page-header {
     align-items: start;
     gap: 18px;
@@ -729,5 +896,39 @@ footer {
 
   .world-section h2 {
     font-size: 2.35rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-button span,
+  .site-menu,
+  .hero-copy-ready,
+  .world-section h2,
+  .faq-list details,
+  .faq-list details[open] p,
+  .faq-list .faq-link,
+  .subpage,
+  .subpage > .page-header,
+  .subpage > section,
+  .subpage > h2,
+  .subpage > p,
+  .subpage > ul,
+  .subpage > ol,
+  .subpage .entity,
+  .subpage a,
+  .subpage img {
+    animation: none;
+    transition: none;
+  }
+
+  .world-section h2,
+  .faq-list details {
+    opacity: 1;
+    transform: none;
+  }
+
+  .faq-list details[open] p,
+  .faq-list .faq-link {
+    transform: none;
   }
 }

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Der Spieler | Loors</title>
+  <meta name="description" content="Erfahre mehr über die Rolle und Aufgaben des Spielers in Roblox DOORS.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="subpage">
+    <a href="../index.html" class="back-link">← Zurück zu Loors</a>
+
+    <header class="page-header">
+      <h1>Der Spieler</h1>
+      <p>
+        Du spielst eine unbekannte Person, die sich in einem geheimnisvollen
+        Gebäude befindet.
+      </p>
+    </header>
+
+    <h2>Deine Aufgaben</h2>
+    <p>Um zu überleben, musst du:</p>
+    <ul>
+      <li>Die verschiedenen Räume erkunden.</li>
+      <li>Türen öffnen und den richtigen Weg finden.</li>
+      <li>Schlüssel und hilfreiche Gegenstände sammeln.</li>
+      <li>Dich vor den Entities verstecken.</li>
+      <li>Rätsel lösen und Hindernisse überwinden.</li>
+      <li>Gemeinsam mit anderen Spielern überleben.</li>
+    </ul>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loors – Entdecke die Welt von DOORS</title>
+  <meta name="description" content="Entdecke die geheimnisvolle Welt von Roblox DOORS, ihre Geschichte, Entitäten und Etagen.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">loors.</div>
+    <button class="menu-button" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="site-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-menu" id="site-menu" aria-label="Hauptmenü">
+      <a href="index.html">Startseite</a>
+      <a href="pages/entities.html">Entitäten</a>
+      <a href="pages/lore.html">Geschichte</a>
+      <a href="pages/mission.html">Spielziel</a>
+      <a href="pages/player.html">Spieler</a>
+      <a href="pages/floor.html">Etagen</a>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <section class="hero" id="about" style="background-image: url('assest/background.jpg');">
+      <div class="hero-copy">
+        <h1>Willkommen bei<br>Loors.</h1>
+        <p>Entdecke die geheimnisvolle Welt von DOORS – Tür für Tür.</p>
+      </div>
+    </section>
+
+    <section class="world-section" aria-labelledby="world-title">
+      <h2 id="world-title">Die Welt von DOORS</h2>
+      <div class="faq-list">
+        <details open>
+          <summary><span>01</span> Worum geht es in DOORS?</summary>
+          <p>Hinter jeder Tür wartet ein neuer Raum – und vielleicht eine neue Gefahr. Entdecke die Geschichte und Geheimnisse des Spiels. <a class="faq-link" href="pages/lore.html">Die Geschichte entdecken &rarr;</a></p>
+        </details>
+
+        <details>
+          <summary><span>02</span> Was ist das Ziel des Spiels?</summary>
+          <p>Überlebe die verschiedenen Bereiche, finde deinen Weg durch die Türen und erreiche immer neue Orte. <a class="faq-link" href="pages/mission.html">Zum Spielziel &rarr;</a></p>
+        </details>
+
+        <details>
+          <summary><span>03</span> Welche Rolle spielt der Spieler?</summary>
+          <p>Du erkundest als unbekannte Person das geheimnisvolle Gebäude, sammelst Gegenstände und weichst den Entitäten aus. <a class="faq-link" href="pages/player.html">Mehr über den Spieler &rarr;</a></p>
+        </details>
+
+        <details>
+          <summary><span>04</span> Was erwartet mich in den anderen Etagen?</summary>
+          <p>Jede Etage bietet eigene Räume, Herausforderungen und Entitäten. Entdecke die verschiedenen Bereiche von DOORS. <a class="faq-link" href="pages/floor.html">Alle Etagen ansehen &rarr;</a></p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>Loors &copy; 2026 · Eine inoffizielle Fanseite zu Roblox DOORS.</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

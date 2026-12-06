@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Floors | Loors</title>
+  <meta name="description" content="Entdecke die Floors und Bereiche von Roblox DOORS: The Hotel, The Mines, The Backdoor und mehr.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="subpage">
+    <a href="../index.html" class="back-link">← Zurück zu Loors</a>
+
+    <header class="page-header">
+      <h1>Die Floors</h1>
+      <p>
+        In DOORS gibt es verschiedene Bereiche, die Floors genannt werden.
+        Jeder Bereich hat eigene Räume, Herausforderungen und Entities.
+      </p>
+    </header>
+
+    <hr>
+
+    <section>
+      <h2>Floor 1 – The Hotel</h2>
+      <img
+        src="../assest/pic%205.jpg"
+        alt="Darstellung von The Hotel aus Roblox DOORS"
+        loading="lazy"
+        width="600"
+      >
+      <p>
+        Das Hotel ist die erste und bekannteste Etage. Der Spieler muss sich
+        durch 100 nummerierte Türen kämpfen. Dort begegnet man beispielsweise
+        Rush, Seek und Figure.
+      </p>
+      <p>
+        <strong>Besonderheit:</strong>
+        Die Bibliothek und der Kampf gegen Figure.
+      </p>
+    </section>
+
+    <section>
+      <h2>Floor 2 – The Mines</h2>
+      <img
+        src="../assest/pic%206.jpg"
+        alt="The Mines (Floor 2) aus Roblox DOORS"
+        loading="lazy"
+        width="600"
+      >
+      <p>
+        Die Minen sind die zweite große Etage. Sie bestehen aus dunklen Höhlen,
+        Bergwerksanlagen und unterirdischen Wegen.
+      </p>
+      <p>
+        <strong>Besonderheit:</strong>
+        Neue Kreaturen wie Giggle, Grumble und Queen Grumble. Auch Seek und
+        Figure tauchen wieder auf.
+      </p>
+    </section>
+
+    <section>
+      <h2>The Backdoor – Nebenbereich</h2>
+      <img
+        src="../assest/pic%207.jpg"
+        alt="Szene aus The Backdoor in Roblox DOORS"
+        loading="lazy"
+        width="600"
+      >
+      <p>
+        The Backdoor ist ein zusätzlicher Bereich mit einem Zeitlimit. Der
+        Spieler muss schnell Türen öffnen und aufpassen, dass Haste ihn nicht
+        erwischt.
+      </p>
+      <p>
+        <strong>Besonderheit:</strong>
+        Zeitdruck und neue Entities wie Haste, Blitz und Lookman.
+      </p>
+    </section>
+
+    <section>
+      <h2>The Rooms – 1000 Räume</h2>
+      <img
+        src="../assest/pic%204.jpg"
+        alt="Tür A-1000 in The Rooms aus Roblox DOORS"
+        loading="lazy"
+        width="600"
+      >
+      <p>
+        The Rooms ist ein besonderer Spielbereich mit bis zu 1000 Räumen.
+        Er ist besonders schwierig, weil man lange überleben muss.
+      </p>
+      <p>
+        <strong>Besonderheit:</strong>
+        A-60, A-90 und A-120.
+      </p>
+    </section>
+
+    <section>
+      <h2>The Outdoors – Außenbereich</h2>
+      <img
+        src="../assest/pic%208.jpg"
+        alt="Darstellung von The Outdoors aus Roblox DOORS"
+        loading="lazy"
+        width="600"
+      >
+      <p>
+        Dieser Bereich führt den Spieler aus dem Hotel nach draußen. Dort gibt
+        es Wälder, Pflanzen und weitere gefährliche Kreaturen.
+      </p>
+      <p>
+        <strong>Besonderheit:</strong>
+        Eine andere Umgebung und neue Herausforderungen.
+      </p>
+    </section>
+
+    <section>
+      <h2>The Archives – Archiv</h2>
+      <img
+        src="../assest/pic%209.jpg"
+        alt="Die Bibliothek aus Roblox DOORS"
+        loading="lazy"
+        width="600"
+      >
+      <p>
+        The Archives ist ein zusätzlicher Bereich mit verschiedenen Abschnitten,
+        Rätseln und neuen Entities.
+      </p>
+      <p>
+        <strong>Besonderheit:</strong>
+        Erkundung und gefährliche Begegnungen, unter anderem mit Honcho.
+      </p>
+    </section>
+
+    <hr>
+
+  </main>
+</body>
+</html>

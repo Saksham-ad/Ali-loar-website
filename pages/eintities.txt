@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Entitäten | Loors</title>
+
+    <meta name="description" content="Lerne Rush, Ambush und Seek kennen – drei gefährliche Kreaturen aus Roblox DOORS.">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <main class="subpage">
+
+        <a href="../index.html" class="back-link">
+            ← Zurück zu Loors
+        </a>
+
+        <header class="page-header">
+            <h1>Entitäten</h1>
+            <p>
+                Lerne die gefährlichen Kreaturen kennen, die in der Welt von DOORS lauern.
+            </p>
+        </header>
+
+        <hr>
+
+        <section class="entities-section">
+
+            <article class="entity">
+                <header>
+                    <h2>1. Rush</h2>
+                    <p><strong>Kategorie:</strong> Feindliche Kreatur</p>
+                </header>
+
+                <figure>
+                    <img
+                        src="../assest/rush.png"
+                        alt="Rush aus Roblox DOORS"
+                        loading="lazy"
+                        width="500"
+                    >
+                    <figcaption>Rush – Eine schnelle Kreatur.</figcaption>
+                </figure>
+
+                <p>
+                    Rush ist eine schnelle Kreatur. Wenn die Lichter flackern,
+                    kann das ein Zeichen dafür sein, dass Rush kommt.
+                    Der Spieler muss sich in einem Schrank verstecken.
+                </p>
+
+                <p>
+                    <strong>So überlebst du:</strong>
+                    Verstecke dich in einem Schrank, bevor Rush den Raum erreicht.
+                </p>
+            </article>
+
+            <hr>
+
+            <article class="entity">
+                <header>
+                    <h2>2. Ambush</h2>
+                    <p><strong>Kategorie:</strong> Feindliche Kreatur</p>
+                </header>
+
+                <figure>
+                    <img
+                        src="../assest/ambush.jpg"
+                        alt="Ambush aus Roblox DOORS"
+                        loading="lazy"
+                        width="500"
+                    >
+                    <figcaption>Ambush – Eine gefährliche Kreatur, die mehrmals zurückkehrt.</figcaption>
+                </figure>
+
+                <p>
+                    Ambush ähnelt Rush, ist aber gefährlicher. Er kann mehrmals
+                    durch denselben Raum zurückkehren. Der Spieler muss sich
+                    wiederholt verstecken.
+                </p>
+
+                <p>
+                    <strong>So überlebst du:</strong>
+                    Verstecke dich, wenn Ambush kommt, und sei bereit,
+                    dich erneut zu verstecken, wenn er zurückkehrt.
+                </p>
+            </article>
+
+            <hr>
+
+            <article class="entity">
+                <header>
+                    <h2>3. Seek</h2>
+                    <p><strong>Kategorie:</strong> Feindliche Kreatur</p>
+                </header>
+
+                <figure>
+                    <img
+                        src="../assest/seek.jpg"
+                        alt="Seek aus Roblox DOORS"
+                        loading="lazy"
+                        width="500"
+                    >
+                    <figcaption>Seek – Eine schwarze Kreatur mit vielen Augen.</figcaption>
+                </figure>
+
+                <p>
+                    Seek ist eine schwarze Kreatur mit vielen Augen. Er verfolgt
+                    den Spieler in einer Verfolgungsjagd. Dabei muss man
+                    Hindernissen ausweichen und den richtigen Weg finden.
+                </p>
+
+                <p>
+                    <strong>So überlebst du:</strong>
+                    Weiche den Hindernissen aus und finde den richtigen Weg,
+                    während Seek dich verfolgt.
+                </p>
+            </article>
+
+        </section>
+
+        <hr>
+
+
+    </main>
+</body>
+</html>
